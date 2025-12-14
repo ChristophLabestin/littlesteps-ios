@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LittleSteps - Growth Chart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#477eeb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative mx-auto flex h-full min-h-screen w-full max-w-md flex-col overflow-x-hidden shadow-2xl bg-background-light dark:bg-background-dark group/design-root">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 pb-2 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-20">
+<div class="flex-1">
+<h2 class="text-slate-900 dark:text-white text-xl font-extrabold leading-tight tracking-[-0.015em]">Growth &amp; Trends</h2>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button aria-label="Toggle Units" class="flex items-center justify-center h-9 px-3 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300 shadow-sm">
+                    KG / CM
+                </button>
+<button aria-label="Add Measurement" class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-primary/30 shadow-lg hover:bg-blue-600 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[24px]">add</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex flex-col gap-6 p-4 pt-2">
+<!-- Latest Measurement Card -->
+<section class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1c2230] p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] dark:shadow-none border border-slate-100 dark:border-slate-800">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight">Latest Measurement</h3>
+<p class="text-slate-400 dark:text-slate-500 text-sm font-medium leading-normal mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                            Recorded on Oct 24, 2023
+                        </p>
+</div>
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<!-- Stats Grid -->
+<div class="flex flex-wrap gap-3">
+<div class="flex min-w-[90px] flex-1 flex-col gap-1 rounded-xl p-4 bg-blue-50/50 dark:bg-blue-900/10 border border-blue-100 dark:border-blue-900/30">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[18px] text-blue-500">scale</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Weight</p>
+</div>
+<p class="text-primary dark:text-blue-400 tracking-tight text-2xl font-extrabold leading-tight">7.2 <span class="text-sm font-semibold text-slate-500 dark:text-slate-500">kg</span></p>
+</div>
+<div class="flex min-w-[90px] flex-1 flex-col gap-1 rounded-xl p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/30">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[18px] text-slate-400">straighten</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Length</p>
+</div>
+<p class="text-slate-900 dark:text-white tracking-tight text-2xl font-bold leading-tight">65 <span class="text-sm font-semibold text-slate-400">cm</span></p>
+</div>
+</div>
+<div class="flex w-full flex-col gap-1 rounded-xl p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700/30">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px] text-slate-400">face</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Head Circumference</p>
+</div>
+<p class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight">42 <span class="text-sm font-semibold text-slate-400">cm</span></p>
+</div>
+</div>
+</section>
+<!-- Chart Section -->
+<section class="flex flex-col gap-4">
+<!-- Segmented Control -->
+<div class="flex w-full rounded-xl bg-slate-200/60 dark:bg-slate-800/60 p-1">
+<label class="group flex cursor-pointer h-9 flex-1 items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-[#1c2230] has-[:checked]:shadow-sm transition-all duration-200">
+<span class="truncate text-sm font-bold text-slate-500 group-has-[:checked]:text-primary dark:text-slate-400 dark:group-has-[:checked]:text-blue-400">Weight</span>
+<input checked="" class="invisible w-0 h-0 absolute" name="chart-type" type="radio" value="Weight"/>
+</label>
+<label class="group flex cursor-pointer h-9 flex-1 items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-[#1c2230] has-[:checked]:shadow-sm transition-all duration-200">
+<span class="truncate text-sm font-bold text-slate-500 group-has-[:checked]:text-primary dark:text-slate-400 dark:group-has-[:checked]:text-blue-400">Length</span>
+<input class="invisible w-0 h-0 absolute" name="chart-type" type="radio" value="Length"/>
+</label>
+<label class="group flex cursor-pointer h-9 flex-1 items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-[#1c2230] has-[:checked]:shadow-sm transition-all duration-200">
+<span class="truncate text-sm font-bold text-slate-500 group-has-[:checked]:text-primary dark:text-slate-400 dark:group-has-[:checked]:text-blue-400">Head</span>
+<input class="invisible w-0 h-0 absolute" name="chart-type" type="radio" value="Head"/>
+</label>
+</div>
+<!-- Chart Visualization -->
+<div class="relative w-full h-80 bg-white dark:bg-[#1c2230] rounded-xl p-4 shadow-[0_2px_12px_rgba(0,0,0,0.04)] dark:shadow-none border border-slate-100 dark:border-slate-800">
+<!-- Title inside chart -->
+<div class="flex justify-between items-center mb-4">
+<h4 class="text-sm font-bold text-slate-800 dark:text-slate-200">Growth vs. Age</h4>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-blue-300"></span>
+<span class="text-[10px] text-slate-400 uppercase font-bold">WHO Percentile</span>
+</div>
+</div>
+<div class="relative h-56 w-full ml-2">
+<!-- Y-Axis Labels -->
+<div class="absolute left-0 top-0 bottom-6 w-8 flex flex-col justify-between text-[10px] font-medium text-slate-400 border-r border-slate-100 dark:border-slate-700 pr-1 text-right">
+<span>10kg</span>
+<span>8kg</span>
+<span>6kg</span>
+<span>4kg</span>
+<span>2kg</span>
+</div>
+<!-- Graph Area -->
+<div class="absolute left-10 right-0 top-2 bottom-6">
+<!-- Horizontal Grid Lines -->
+<div class="flex flex-col justify-between h-full w-full">
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700/50"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700/50"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700/50"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700/50"></div>
+<div class="w-full h-px bg-slate-100 dark:bg-slate-700/50"></div>
+</div>
+<!-- Chart SVG -->
+<svg class="absolute inset-0 h-full w-full overflow-visible" preserveaspectratio="none">
+<!-- Gradient Definition -->
+<defs>
+<lineargradient id="gradientArea" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#477eeb" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#477eeb" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- WHO Percentile Lines (Background Context) -->
+<path class="dark:stroke-slate-600" d="M0,70 Q60,55 120,45 T280,25" fill="none" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1.5"></path>
+<path class="dark:stroke-slate-600" d="M0,130 Q60,100 120,80 T280,60" fill="none" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1.5"></path>
+<!-- Actual Data Line -->
+<!-- Path Logic: Starts lower left, curves up to match 7.2kg point -->
+<path class="drop-shadow-sm" d="M0,140 C40,110 90,80 140,65 S240,40 280,35" fill="none" stroke="#477eeb" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<!-- Area under curve (Optional for fanciness) -->
+<path class="dark:opacity-40" d="M0,140 C40,110 90,80 140,65 S240,40 280,35 V180 H0 Z" fill="url(#gradientArea)" style="mix-blend-mode: multiply;"></path>
+<!-- Data Points -->
+<circle class="fill-white stroke-primary stroke-2 dark:fill-slate-800" cx="0" cy="140" r="3"></circle>
+<circle class="fill-white stroke-primary stroke-2 dark:fill-slate-800" cx="140" cy="65" r="3"></circle>
+<!-- Last Measured Point (Active) -->
+<circle class="fill-primary stroke-white stroke-2 shadow-lg dark:stroke-slate-800" cx="280" cy="35" r="5"></circle>
+</svg>
+<!-- Tooltip/Label for last point -->
+<div class="absolute right-[-10px] top-[5px] flex flex-col items-center">
+<div class="mb-2 rounded bg-slate-800 px-2 py-1 text-[10px] font-bold text-white shadow-lg dark:bg-white dark:text-slate-900">
+                                    7.2 kg
+                                </div>
+<!-- Triangle pointer -->
+<div class="h-2 w-2 -mt-3 rotate-45 bg-slate-800 dark:bg-white"></div>
+</div>
+</div>
+<!-- X-Axis Labels -->
+<div class="absolute left-10 right-0 bottom-0 flex justify-between text-[10px] font-medium text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-700">
+<span>Birth</span>
+<span>2m</span>
+<span>4m</span>
+<span>6m</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Actions & History -->
+<button class="flex w-full items-center justify-between rounded-xl bg-white dark:bg-[#1c2230] p-4 shadow-sm border border-slate-100 dark:border-slate-800 group active:scale-[0.99] transition-all">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-primary dark:bg-blue-900/20 dark:text-blue-400">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<div class="flex flex-col items-start">
+<span class="text-sm font-bold text-slate-900 dark:text-white">View Full History</span>
+<span class="text-xs text-slate-400">See all past logs</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+<!-- Disclaimer -->
+<div class="rounded-lg bg-slate-100 p-4 dark:bg-slate-800/50 mt-2">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-slate-400 text-[20px] mt-0.5">info</span>
+<p class="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+<strong class="text-slate-700 dark:text-slate-300">Not Medical Advice.</strong> 
+                        LittleSteps data is for tracking purposes only and does not substitute professional medical advice. Always consult your pediatrician.
+                    </p>
+</div>
+</div>
+<!-- Bottom Spacer for Home Bar -->
+<div class="h-8"></div>
+</main>
+</div>
+</body></html>

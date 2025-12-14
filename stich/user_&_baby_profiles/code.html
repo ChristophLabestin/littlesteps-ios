@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LittleSteps - Profile</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4094e7",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                        "text-main": "#0e141b",
+                        "text-secondary": "#4f7396",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2632",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-white min-h-screen pb-24 antialiased">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center justify-between px-4 py-3">
+<div class="w-12">
+<!-- Placeholder for balance if needed, or back button -->
+</div>
+<h1 class="text-lg font-bold text-center flex-1 text-text-main dark:text-white">Profile</h1>
+<button class="flex w-12 items-center justify-end text-primary font-bold text-sm">
+                Sign Out
+            </button>
+</div>
+</header>
+<main class="w-full max-w-md mx-auto flex flex-col gap-6 p-4">
+<!-- User Profile Card -->
+<section class="bg-surface-light dark:bg-surface-dark rounded-2xl p-6 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col items-center relative overflow-hidden">
+<!-- Decorative background blob -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/10 rounded-full blur-2xl"></div>
+<div class="relative z-10 flex flex-col items-center gap-4 w-full">
+<div class="relative group">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-24 w-24 border-4 border-white dark:border-surface-dark shadow-md" data-alt="Profile picture of a smiling mother" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD0tzKJYrXxTIUiJ9QZvIL10SrHPebofHPM8TVdly8c6xl_zlSz2_WwDcrfgI_VgiI8HWSkVlOKz8Nac8pHYpP6lp7k1GUJHmCj8RUAs4yiLTo0Du6r6I641Yda-iUh3I57mCZLjm8k8hk03r1Tkst-ggRcHYBA1pCbfIiGxZYtjBtUx65j6iE_9hwwjsp0My9143_zdUDsQG7kuVBra69FRLjVCrYXAO-Yep9X_ZYh7G1mch51N9cBPDHo4_7GggYjT-fA5peeV3Q");'>
+</div>
+<button class="absolute bottom-0 right-0 bg-primary text-white p-1.5 rounded-full shadow-lg hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+<div class="text-center space-y-1">
+<h2 class="text-xl font-bold text-text-main dark:text-white">Sarah Jenkins</h2>
+<p class="text-text-secondary text-sm">sarah.j@little-steps.com</p>
+<div class="mt-3 inline-flex items-center gap-1.5 px-3 py-1 bg-primary/10 rounded-full">
+<span class="material-symbols-outlined text-primary text-[16px]">verified_user</span>
+<span class="text-primary text-xs font-bold uppercase tracking-wide">Family Owner</span>
+</div>
+</div>
+<button class="w-full mt-2 py-2.5 px-4 bg-background-light dark:bg-gray-800 text-text-main dark:text-white text-sm font-semibold rounded-xl hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                    Edit Profile
+                </button>
+</div>
+</section>
+<!-- Babies Section -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between px-1">
+<h3 class="text-lg font-bold text-text-main dark:text-white">My Little Ones</h3>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Baby 1 -->
+<div class="group relative flex items-center justify-between bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:border-primary/30 transition-all cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Cute baby boy smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTGWEKOr4iblVi9zUO3QB-4vCOtEAlzc6ksX-WzVgZ5mMysM3TLq5WkMPrMDeakZ2WcYaR4tawgAHaa7fvS09TRYRrFQAJ346xDzllM2WyMl06wdVdSppuRFgkatQ1oxIyGWOUYupdwrbD7AtjL45ny1UCS-baS4whTi_OGPaUzeUrgkd--1ZR9eHTALCT3r2r_QDheb6827pPbQs3tVEf0A8YzvmifuZMUIWGZ2dQTajx9RPP08u44jfIwhvHftOCWnQ6xZomiFc");'>
+</div>
+<div class="flex flex-col">
+<span class="text-base font-bold text-text-main dark:text-white">Leo</span>
+<span class="text-sm text-text-secondary">6 Months old</span>
+</div>
+</div>
+<div class="h-10 w-10 flex items-center justify-center rounded-full bg-background-light dark:bg-gray-800 text-text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- Baby 2 -->
+<div class="group relative flex items-center justify-between bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 hover:border-primary/30 transition-all cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Toddler girl playing with toys" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBrYdblfEGYddsWOG0ZlfyJfyJrPhJqqvPNUHDWfbGucerKhFZYllyq9VSaKVA7WcD5I8KSSQs4oR75jQ8PO09KSUJiI8YE83hihKcmCPObKxyYCPHzS9_r373LUAr__iFyfDtqm1qChMc4wWF86jOqq8B7fp0wW05WOVLUU1kbfKtxzdyrIznKNfyUcAiY5wuzWH7TR43oiZnnHq80LV4sGJx7JiMsiUIFPEVKHcZqI8ZlVjMDspekrNZ3dxyrWMwfzkDghROz4Qg");'>
+</div>
+<div class="flex flex-col">
+<span class="text-base font-bold text-text-main dark:text-white">Mia</span>
+<span class="text-sm text-text-secondary">2 Years old</span>
+</div>
+</div>
+<div class="h-10 w-10 flex items-center justify-center rounded-full bg-background-light dark:bg-gray-800 text-text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- Add Baby Button -->
+<button class="flex items-center justify-center gap-2 w-full p-4 border-2 border-dashed border-primary/40 rounded-2xl text-primary font-semibold hover:bg-primary/5 transition-colors group">
+<div class="h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</div>
+<span>Add another child</span>
+</button>
+</div>
+</section>
+<!-- General Settings Grid -->
+<section class="flex flex-col gap-3 pt-2">
+<h3 class="text-lg font-bold text-text-main dark:text-white px-1">Settings</h3>
+<div class="grid grid-cols-2 gap-3">
+<!-- Family Members -->
+<button class="bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-3 items-start hover:shadow-md transition-shadow text-left">
+<div class="p-2 rounded-xl bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-300">
+<span class="material-symbols-outlined">diversity_3</span>
+</div>
+<div>
+<span class="block font-bold text-text-main dark:text-white text-sm">Family</span>
+<span class="block text-xs text-text-secondary mt-0.5">Manage invites</span>
+</div>
+</button>
+<!-- Notifications -->
+<button class="bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-3 items-start hover:shadow-md transition-shadow text-left">
+<div class="p-2 rounded-xl bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-300">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div>
+<span class="block font-bold text-text-main dark:text-white text-sm">Notifications</span>
+<span class="block text-xs text-text-secondary mt-0.5">Alerts &amp; sounds</span>
+</div>
+</button>
+<!-- Subscription -->
+<button class="bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-3 items-start hover:shadow-md transition-shadow text-left">
+<div class="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-300">
+<span class="material-symbols-outlined">card_membership</span>
+</div>
+<div>
+<span class="block font-bold text-text-main dark:text-white text-sm">Subscription</span>
+<span class="block text-xs text-text-secondary mt-0.5">Premium Plan</span>
+</div>
+</button>
+<!-- Help -->
+<button class="bg-surface-light dark:bg-surface-dark p-4 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-3 items-start hover:shadow-md transition-shadow text-left">
+<div class="p-2 rounded-xl bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300">
+<span class="material-symbols-outlined">help</span>
+</div>
+<div>
+<span class="block font-bold text-text-main dark:text-white text-sm">Support</span>
+<span class="block text-xs text-text-secondary mt-0.5">Help Center</span>
+</div>
+</button>
+</div>
+<!-- App Version -->
+<div class="mt-4 text-center">
+<p class="text-xs text-text-secondary">LittleSteps v2.4.0 (Build 302)</p>
+</div>
+</section>
+</main>
+<!-- Floating Bottom Navigation (simulated) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-white dark:bg-surface-dark/90 backdrop-blur-md border border-gray-100 dark:border-gray-700 rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.12)] p-2 z-40">
+<nav class="flex justify-between items-center px-6">
+<button class="flex flex-col items-center gap-1 p-2 text-text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined">analytics</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined">calendar_month</span>
+</button>
+<div class="relative -top-6">
+<button class="bg-primary text-white h-14 w-14 rounded-full flex items-center justify-center shadow-lg shadow-primary/40 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 p-2 text-text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined">forum</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-primary">
+<span class="material-symbols-outlined fill-current">person</span>
+</button>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Log Growth Entry - LittleSteps</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#477eeb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-2xl bg-white dark:bg-[#111621]">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center justify-between px-4 py-3 bg-white/90 dark:bg-[#111621]/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight text-center flex-1">Log Growth</h1>
+<div class="size-10"></div> <!-- Spacer for visual balance -->
+</header>
+<!-- Illustration Hero (Subtle) -->
+<div class="px-6 pt-6 pb-2 flex justify-center">
+<div class="relative w-full h-32 rounded-2xl overflow-hidden flex items-center justify-center bg-blue-50 dark:bg-slate-800">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#477eeb 1px, transparent 1px); background-size: 16px 16px;"></div>
+<img class="h-24 w-auto object-contain z-10" data-alt="Cute abstract growth chart illustration with ruler lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-dZjRtZSBsT8Rv6TQjj_maPP0ABL6zz7xoWahmug5kIsgDjvmni_EWrNvEGGgKc07C1zz49y4o0g_Zf8b7s3hn1oQEZhtNzseDmA3DfVJNpEwsG55324jKvNnOoCbhTDoEYEhAPAsB6XdyXhpuzDmQQzXY4T2srMLeBYNJ-TxeipLF0dzbvSJOdOFu56YKtLsT61JXoXo-0chqD9hE1-6kWGj5xpRJqqCi-DC4a_ctPpTsDGR4_mL0YcHzWZI5ib2avRIqsarMvk"/>
+</div>
+</div>
+<!-- Main Form Content -->
+<main class="flex-1 px-4 py-4 space-y-6">
+<!-- Weight Section -->
+<div class="space-y-3">
+<div class="flex items-center justify-between px-1">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">monitor_weight</span>
+                        Weight
+                    </label>
+<span class="text-xs font-medium text-slate-400">Last: 5.2 kg</span>
+</div>
+<div class="relative flex items-center">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-0 rounded-2xl py-4 pl-5 pr-24 text-2xl font-bold text-slate-900 dark:text-white placeholder:text-slate-300 dark:placeholder:text-slate-600 focus:ring-2 focus:ring-primary/50 transition-all shadow-sm" inputmode="decimal" placeholder="0.00" type="number"/>
+<div class="absolute right-2 top-2 bottom-2 bg-white dark:bg-slate-700 p-1 rounded-xl shadow-sm flex">
+<button class="px-3 py-1 text-xs font-bold rounded-lg bg-primary text-white shadow-sm transition-transform active:scale-95">kg</button>
+<button class="px-3 py-1 text-xs font-bold rounded-lg text-slate-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">lb</button>
+</div>
+</div>
+</div>
+<!-- Length Section -->
+<div class="space-y-3">
+<div class="flex items-center justify-between px-1">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">straighten</span>
+                        Length
+                    </label>
+<span class="text-xs font-medium text-slate-400">Last: 58 cm</span>
+</div>
+<div class="relative flex items-center">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-0 rounded-2xl py-4 pl-5 pr-24 text-2xl font-bold text-slate-900 dark:text-white placeholder:text-slate-300 dark:placeholder:text-slate-600 focus:ring-2 focus:ring-primary/50 transition-all shadow-sm" inputmode="decimal" placeholder="0.00" type="number"/>
+<div class="absolute right-2 top-2 bottom-2 bg-white dark:bg-slate-700 p-1 rounded-xl shadow-sm flex">
+<button class="px-3 py-1 text-xs font-bold rounded-lg bg-primary text-white shadow-sm transition-transform active:scale-95">cm</button>
+<button class="px-3 py-1 text-xs font-bold rounded-lg text-slate-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">in</button>
+</div>
+</div>
+</div>
+<!-- Head Circumference Section -->
+<div class="space-y-3">
+<div class="flex items-center justify-between px-1">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">face</span>
+                        Head Circ.
+                    </label>
+<span class="text-xs font-medium text-slate-400">Last: 38 cm</span>
+</div>
+<div class="relative flex items-center">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-0 rounded-2xl py-4 pl-5 pr-24 text-2xl font-bold text-slate-900 dark:text-white placeholder:text-slate-300 dark:placeholder:text-slate-600 focus:ring-2 focus:ring-primary/50 transition-all shadow-sm" inputmode="decimal" placeholder="0.00" type="number"/>
+<div class="absolute right-2 top-2 bottom-2 bg-white dark:bg-slate-700 p-1 rounded-xl shadow-sm flex">
+<button class="px-3 py-1 text-xs font-bold rounded-lg bg-primary text-white shadow-sm transition-transform active:scale-95">cm</button>
+<button class="px-3 py-1 text-xs font-bold rounded-lg text-slate-400 dark:text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">in</button>
+</div>
+</div>
+</div>
+<!-- Date & Time Picker -->
+<div class="pt-2">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 px-1">Date &amp; Time</label>
+<button class="flex items-center justify-between w-full bg-slate-50 dark:bg-slate-800 rounded-2xl p-4 text-left group hover:bg-blue-50 dark:hover:bg-slate-700 transition-colors">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-white dark:bg-slate-700 flex items-center justify-center text-primary shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Today</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">10:42 AM</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Notes Field -->
+<div class="pb-24"> <!-- Added padding bottom for floating button/keyboard -->
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2 px-1">Note (Optional)</label>
+<textarea class="w-full bg-slate-50 dark:bg-slate-800 border-0 rounded-2xl p-4 text-base text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:ring-2 focus:ring-primary/50 transition-all resize-none shadow-sm" placeholder="Any milestones or observations?" rows="3"></textarea>
+</div>
+</main>
+<!-- Floating Action Button Area -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-white via-white to-transparent dark:from-[#111621] dark:via-[#111621] dark:to-transparent pb-8 max-w-md mx-auto pointer-events-none">
+<button class="pointer-events-auto w-full bg-primary hover:bg-blue-600 text-white font-bold text-lg py-4 rounded-full shadow-lg shadow-blue-500/30 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">check_circle</span>
+                Save Entry
+            </button>
+</div>
+</div>
+</body></html>

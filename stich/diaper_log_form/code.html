@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Diaper Log Form</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#477eeb",
+                        "secondary": "#facc15", /* Warm yellow */
+                        "background-light": "#f8f9fc",
+                        "background-dark": "#111621",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e293b",
+                        "border-light": "#e7ebf3",
+                        "border-dark": "#334155",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom styles for consistent overrides */
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        /* Hide scrollbar for clean look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-slate-900 dark:text-white overflow-x-hidden transition-colors duration-200">
+<div class="relative flex h-full w-full max-w-md mx-auto flex-col group/design-root pb-24">
+<!-- Header: TopAppBar -->
+<div class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-transparent dark:border-border-dark px-4 py-3 flex items-center justify-between">
+<button class="flex items-center justify-center h-10 w-10 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center">Log Diaper</h2>
+<button class="flex items-center justify-end px-2">
+<span class="text-primary text-base font-bold leading-normal tracking-wide">Save</span>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 flex flex-col gap-6 pt-4">
+<!-- Time Selector: ListItem -->
+<div class="px-4">
+<div class="group flex items-center gap-4 bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-border-light dark:border-border-dark cursor-pointer active:scale-[0.99] transition-transform">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Time</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Today</p>
+</div>
+<div class="shrink-0 flex items-center gap-2 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 rounded-lg">
+<p class="text-primary text-sm font-bold leading-normal">10:45 AM</p>
+</div>
+</div>
+</div>
+<!-- Status Selection: SegmentedButtons (Modified for Large Touch Targets) -->
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight px-4">Status</h3>
+<div class="grid grid-cols-3 gap-3 px-4">
+<!-- Option 1: Wet -->
+<label class="relative cursor-pointer group">
+<input checked="" class="peer sr-only" name="diaper_status" type="radio" value="wet"/>
+<div class="flex flex-col items-center justify-center h-32 rounded-2xl border-2 border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark transition-all duration-200 peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:shadow-md">
+<div class="mb-2 p-3 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 group-hover:scale-110 transition-transform duration-200 peer-checked:bg-primary peer-checked:text-white">
+<span class="material-symbols-outlined text-[32px]">water_drop</span>
+</div>
+<span class="text-slate-600 dark:text-slate-300 font-bold text-sm peer-checked:text-primary">Wet</span>
+</div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-primary">
+<span class="material-symbols-outlined text-[20px] font-bold">check_circle</span>
+</div>
+</label>
+<!-- Option 2: Dirty -->
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="diaper_status" type="radio" value="dirty"/>
+<div class="flex flex-col items-center justify-center h-32 rounded-2xl border-2 border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark transition-all duration-200 peer-checked:border-secondary peer-checked:bg-secondary/5 peer-checked:shadow-md">
+<div class="mb-2 p-3 rounded-full bg-yellow-100 dark:bg-yellow-900/30 text-yellow-600 dark:text-yellow-400 group-hover:scale-110 transition-transform duration-200 peer-checked:bg-secondary peer-checked:text-slate-900">
+<span class="material-symbols-outlined text-[32px]">grain</span>
+</div>
+<span class="text-slate-600 dark:text-slate-300 font-bold text-sm peer-checked:text-slate-900">Dirty</span>
+</div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-secondary">
+<span class="material-symbols-outlined text-[20px] font-bold">check_circle</span>
+</div>
+</label>
+<!-- Option 3: Both -->
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="diaper_status" type="radio" value="both"/>
+<div class="flex flex-col items-center justify-center h-32 rounded-2xl border-2 border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark transition-all duration-200 peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:shadow-md">
+<div class="mb-2 p-3 rounded-full bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 group-hover:scale-110 transition-transform duration-200 peer-checked:bg-primary peer-checked:text-white flex items-center">
+<span class="material-symbols-outlined text-[28px]">water_drop</span>
+<span class="material-symbols-outlined text-[16px] -ml-2 mb-3">grain</span>
+</div>
+<span class="text-slate-600 dark:text-slate-300 font-bold text-sm peer-checked:text-primary">Both</span>
+</div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 transition-opacity text-primary">
+<span class="material-symbols-outlined text-[20px] font-bold">check_circle</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Consistency (Conditional Style Section) -->
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight px-4 pt-2">Consistency</h3>
+<div class="flex px-4 gap-2 overflow-x-auto no-scrollbar pb-2">
+<label class="cursor-pointer shrink-0">
+<input checked="" class="peer sr-only" name="consistency" type="radio"/>
+<span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 font-semibold text-sm peer-checked:bg-slate-800 peer-checked:text-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 transition-colors">
+<span class="material-symbols-outlined text-[18px]">radio_button_unchecked</span>
+                            Normal
+                        </span>
+</label>
+<label class="cursor-pointer shrink-0">
+<input class="peer sr-only" name="consistency" type="radio"/>
+<span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 font-semibold text-sm peer-checked:bg-slate-800 peer-checked:text-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 transition-colors">
+<span class="material-symbols-outlined text-[18px]">water</span>
+                            Loose
+                        </span>
+</label>
+<label class="cursor-pointer shrink-0">
+<input class="peer sr-only" name="consistency" type="radio"/>
+<span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 font-semibold text-sm peer-checked:bg-slate-800 peer-checked:text-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 transition-colors">
+<span class="material-symbols-outlined text-[18px]">circle</span>
+                            Hard
+                        </span>
+</label>
+<label class="cursor-pointer shrink-0">
+<input class="peer sr-only" name="consistency" type="radio"/>
+<span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-border-light dark:border-border-dark bg-white dark:bg-surface-dark text-slate-600 dark:text-slate-300 font-semibold text-sm peer-checked:bg-slate-800 peer-checked:text-white dark:peer-checked:bg-white dark:peer-checked:text-slate-900 transition-colors">
+<span class="material-symbols-outlined text-[18px]">blur_on</span>
+                            Seedy
+                        </span>
+</label>
+</div>
+</div>
+<!-- Notes Section: HeadlineText & Custom Textarea -->
+<div class="flex flex-col gap-3 px-4">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight pt-2">Details (Optional)</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl p-4 border border-border-light dark:border-border-dark shadow-sm">
+<textarea class="w-full bg-transparent border-none text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:ring-0 text-base font-normal resize-none leading-relaxed" placeholder="Any details? (e.g., rash, heavy leak, color, amount)" rows="4"></textarea>
+</div>
+</div>
+<!-- Image for visual context (Abstract/Pattern) -->
+<div class="px-4 pt-2 pb-6">
+<div class="relative w-full h-24 rounded-xl overflow-hidden bg-gradient-to-r from-blue-50 to-blue-100 dark:from-slate-800 dark:to-slate-800/50 flex items-center justify-center p-4">
+<!-- Abstract pattern for decoration -->
+<img class="absolute inset-0 w-full h-full object-cover opacity-20 dark:opacity-10" data-alt="Soft blurred abstract background with light blue and white tones representing cleanliness" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-BIGyaCo5I30gmRo7PmymCd3a3K_enEJ29SvVfWKf5isO1uBRiF9Xepj7-9wj6ZknE8eKIj9iVm9jshBzDGXp8F7pgggks7Q9d6aM5SVJjQ33IFafVX80WV26_eyTqtBmpLdH5Jcvi69sQDFisMWmsXribmPsdzkeTrO_SFNtRcfu3k9vh_PIATVyDNt8xSTtVKyvNdEtIg3NXZtQpyZ6NNAd3YeS5KTpQ8QtsqwtidOHYobfKN52JLZ42OKWL0LiGZAPvvN9ITs"/>
+<div class="relative z-10 flex items-center gap-3">
+<div class="bg-white/80 dark:bg-slate-700/80 p-2 rounded-full backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary">lightbulb</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Tip: Use the note field to track medication or diet changes.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button Area (Fixed Bottom) -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark pointer-events-none">
+<div class="max-w-md mx-auto pointer-events-auto">
+<button class="w-full h-14 bg-primary hover:bg-blue-600 active:bg-blue-700 text-white rounded-xl font-bold text-lg shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 transition-all transform active:scale-[0.98]">
+<span class="material-symbols-outlined">save</span>
+                    Save Entry
+                </button>
+</div>
+</div>
+</div>
+</body></html>

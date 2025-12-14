@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Feeding Log Form</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#477eeb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display antialiased overflow-x-hidden">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark group/design-root shadow-2xl">
+<!-- Header -->
+<div class="flex items-center px-4 py-4 justify-between sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<button class="text-slate-500 dark:text-slate-400 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[28px]">close</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center">Log Feeding</h2>
+<button class="flex h-10 items-center justify-center px-2">
+<p class="text-primary text-base font-bold leading-normal tracking-wide">Save</p>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 flex flex-col px-4 pb-24">
+<!-- Feeding Type Section -->
+<div class="mt-2">
+<h2 class="text-slate-900 dark:text-white tracking-tight text-[22px] font-bold leading-tight pb-3 pt-2">Feeding Type</h2>
+<div class="flex h-12 w-full items-center justify-center rounded-xl bg-slate-200 dark:bg-[#243047] p-1">
+<!-- Breast (Active) -->
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 bg-white dark:bg-primary shadow-sm text-primary dark:text-white transition-all duration-200">
+<span class="truncate text-sm font-bold">Breast</span>
+<input checked="" class="invisible w-0 absolute" name="feeding-type" type="radio" value="Breast"/>
+</label>
+<!-- Bottle -->
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 text-slate-500 dark:text-[#93a5c8] hover:text-slate-700 dark:hover:text-white transition-colors">
+<span class="truncate text-sm font-medium">Bottle</span>
+<input class="invisible w-0 absolute" name="feeding-type" type="radio" value="Bottle"/>
+</label>
+<!-- Solid -->
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 text-slate-500 dark:text-[#93a5c8] hover:text-slate-700 dark:hover:text-white transition-colors">
+<span class="truncate text-sm font-medium">Solid</span>
+<input class="invisible w-0 absolute" name="feeding-type" type="radio" value="Solid"/>
+</label>
+</div>
+</div>
+<div class="h-6"></div>
+<!-- Details Section -->
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight">Details</h3>
+<!-- Duration helper for Breast feeding -->
+<span class="text-xs font-medium text-primary bg-primary/10 px-3 py-1 rounded-full">Timer: 15m 30s</span>
+</div>
+<!-- Side Selection (RadioList) -->
+<div class="flex flex-col gap-3">
+<div class="flex gap-3">
+<label class="flex-1 relative cursor-pointer group">
+<input checked="" class="peer invisible absolute" name="side-selection" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-2xl border-2 border-transparent bg-white dark:bg-[#1c2536] p-4 text-center h-28 peer-checked:border-primary peer-checked:bg-blue-50 dark:peer-checked:bg-[#1c2536] transition-all shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-2 text-slate-400 peer-checked:text-primary">arrow_back</span>
+<span class="text-sm font-bold text-slate-700 dark:text-white peer-checked:text-primary">Left Side</span>
+<span class="text-xs text-slate-400 mt-1">Last: 2h ago</span>
+</div>
+</label>
+<label class="flex-1 relative cursor-pointer group">
+<input class="peer invisible absolute" name="side-selection" type="radio"/>
+<div class="flex flex-col items-center justify-center rounded-2xl border-2 border-transparent bg-white dark:bg-[#1c2536] p-4 text-center h-28 peer-checked:border-primary peer-checked:bg-blue-50 dark:peer-checked:bg-[#1c2536] transition-all shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-2 text-slate-400 peer-checked:text-primary">arrow_forward</span>
+<span class="text-sm font-bold text-slate-700 dark:text-white peer-checked:text-primary">Right Side</span>
+<span class="text-xs text-slate-400 mt-1">Start now</span>
+</div>
+</label>
+</div>
+<label class="w-full relative cursor-pointer group">
+<input class="peer invisible absolute" name="side-selection" type="radio"/>
+<div class="flex items-center justify-between rounded-xl border border-slate-200 dark:border-[#344465] bg-transparent px-4 py-3 peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+<span class="text-sm font-medium text-slate-700 dark:text-white">Both Sides</span>
+<div class="size-5 rounded-full border border-slate-300 dark:border-slate-500 peer-checked:border-primary peer-checked:bg-primary flex items-center justify-center">
+<div class="size-2 bg-white rounded-full hidden peer-checked:block"></div>
+</div>
+</div>
+</label>
+</div>
+</div>
+<div class="h-6"></div>
+<!-- Time Picker Section -->
+<div class="space-y-3">
+<h3 class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight">Time</h3>
+<button class="w-full flex items-center justify-between bg-white dark:bg-[#1c2536] rounded-xl p-4 shadow-sm hover:bg-slate-50 dark:hover:bg-[#253045] transition-colors text-left">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-full bg-orange-100 dark:bg-orange-500/20 text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400">Start Time</p>
+<p class="text-base font-bold text-slate-900 dark:text-white">Today, 2:30 PM</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">edit</span>
+</button>
+</div>
+<div class="h-6"></div>
+<!-- Notes Section -->
+<div class="space-y-3">
+<h3 class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight">Note</h3>
+<div class="relative">
+<textarea class="w-full min-h-[120px] bg-white dark:bg-[#1c2536] text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 rounded-xl border-none p-4 focus:ring-2 focus:ring-primary focus:bg-white dark:focus:bg-[#1c2536] transition-all resize-none shadow-sm text-base leading-relaxed" placeholder="Baby was a bit fussy..."></textarea>
+<div class="absolute bottom-3 right-3 flex gap-2">
+<button class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-400 transition-colors">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-400 transition-colors">
+<span class="material-symbols-outlined text-[20px]">image</span>
+</button>
+</div>
+</div>
+</div>
+<div class="h-8"></div>
+</div>
+<!-- Sticky Footer Button -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-light dark:from-background-dark via-background-light dark:via-background-dark to-transparent max-w-md mx-auto">
+<button class="w-full h-14 rounded-2xl bg-primary hover:bg-blue-600 text-white font-bold text-lg shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 transition-transform active:scale-[0.98]">
+<span class="material-symbols-outlined">check_circle</span>
+                Save Entry
+            </button>
+</div>
+</div>
+</body></html>

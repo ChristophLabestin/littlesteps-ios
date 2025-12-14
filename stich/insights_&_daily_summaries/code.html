@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LittleSteps - Insights</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4094e7",
+                        "primary-soft": "#e0f0ff",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1a2632",
+                        "text-main": "#0e141b",
+                        "text-secondary": "#4f7396",
+                        "accent-teal": "#40e7d2",
+                        "accent-purple": "#a040e7",
+                        "accent-orange": "#e79340",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Hide scrollbar for clean look in horizontal scrolls if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full max-w-md mx-auto flex-col overflow-hidden bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- Top App Bar -->
+<header class="flex items-center px-4 py-4 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-white dark:bg-card-dark shadow-sm text-text-main dark:text-white cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_back</span>
+</div>
+<div class="flex flex-col items-center">
+<h2 class="text-text-main dark:text-white text-lg font-bold leading-tight tracking-tight">Insights</h2>
+<span class="text-xs font-medium text-text-secondary">Baby Liam</span>
+</div>
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full bg-white dark:bg-card-dark shadow-sm text-primary cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">calendar_today</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col px-4 pb-24 space-y-6 overflow-y-auto no-scrollbar">
+<!-- Segmented Control -->
+<div class="flex w-full">
+<div class="flex w-full items-center justify-center rounded-xl bg-gray-200 dark:bg-gray-800 p-1">
+<label class="flex cursor-pointer flex-1 items-center justify-center rounded-lg py-1.5 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-text-secondary text-sm font-semibold">
+<span>Day</span>
+<input class="hidden" name="period" type="radio" value="Day"/>
+</label>
+<label class="flex cursor-pointer flex-1 items-center justify-center rounded-lg py-1.5 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-text-secondary text-sm font-semibold">
+<span>Week</span>
+<input checked="" class="hidden" name="period" type="radio" value="Week"/>
+</label>
+<label class="flex cursor-pointer flex-1 items-center justify-center rounded-lg py-1.5 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-card-dark has-[:checked]:shadow-sm has-[:checked]:text-primary text-text-secondary text-sm font-semibold">
+<span>Month</span>
+<input class="hidden" name="period" type="radio" value="Month"/>
+</label>
+</div>
+</div>
+<!-- Date Range Indicator -->
+<div class="flex items-center justify-center -mt-2">
+<span class="text-xs font-medium text-text-secondary bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full">Oct 16 - Oct 22</span>
+</div>
+<!-- Sleep Patterns Card -->
+<div class="flex flex-col gap-4 rounded-2xl bg-card-light dark:bg-card-dark p-5 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<div class="p-1.5 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined" style="font-size: 20px;">bedtime</span>
+</div>
+<h3 class="text-text-main dark:text-white text-base font-bold">Sleep Patterns</h3>
+</div>
+<p class="text-text-secondary text-xs pl-9">Target: 14h / day</p>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold text-text-main dark:text-white tracking-tight">12h 30m</p>
+<p class="text-xs font-medium text-green-500 flex items-center justify-end gap-0.5">
+<span class="material-symbols-outlined" style="font-size: 14px;">trending_up</span>
+                            +15m
+                        </p>
+</div>
+</div>
+<div class="h-40 w-full mt-2 relative">
+<!-- Custom Bar Chart Visualization -->
+<div class="flex h-full items-end justify-between px-2 gap-2">
+<!-- Monday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary/30 dark:bg-primary/20 rounded-t-md relative group-hover:bg-primary/50 transition-colors" style="height: 40%;"></div>
+<span class="text-[10px] font-bold text-text-secondary">M</span>
+</div>
+<!-- Tuesday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary/30 dark:bg-primary/20 rounded-t-md group-hover:bg-primary/50 transition-colors" style="height: 45%;"></div>
+<span class="text-[10px] font-bold text-text-secondary">T</span>
+</div>
+<!-- Wednesday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary rounded-t-md shadow-[0_0_10px_rgba(64,148,231,0.3)] relative" style="height: 85%;">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-text-main text-white text-[10px] px-1.5 py-0.5 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap z-10">13h</div>
+</div>
+<span class="text-[10px] font-bold text-text-main dark:text-white">W</span>
+</div>
+<!-- Thursday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary/30 dark:bg-primary/20 rounded-t-md group-hover:bg-primary/50 transition-colors" style="height: 50%;"></div>
+<span class="text-[10px] font-bold text-text-secondary">T</span>
+</div>
+<!-- Friday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary/30 dark:bg-primary/20 rounded-t-md group-hover:bg-primary/50 transition-colors" style="height: 45%;"></div>
+<span class="text-[10px] font-bold text-text-secondary">F</span>
+</div>
+<!-- Saturday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary/60 dark:bg-primary/40 rounded-t-md group-hover:bg-primary/80 transition-colors" style="height: 70%;"></div>
+<span class="text-[10px] font-bold text-text-secondary">S</span>
+</div>
+<!-- Sunday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end w-full group">
+<div class="w-full max-w-[24px] bg-primary rounded-t-md shadow-[0_0_10px_rgba(64,148,231,0.3)]" style="height: 75%;"></div>
+<span class="text-[10px] font-bold text-text-secondary">S</span>
+</div>
+</div>
+<!-- Dashed Guideline for average -->
+<div class="absolute top-[30%] w-full border-t border-dashed border-gray-300 dark:border-gray-600 pointer-events-none"></div>
+</div>
+</div>
+<!-- Feeding Frequency Card -->
+<div class="flex flex-col gap-4 rounded-2xl bg-card-light dark:bg-card-dark p-5 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<div class="p-1.5 bg-accent-purple/10 rounded-lg text-accent-purple">
+<span class="material-symbols-outlined" style="font-size: 20px;">local_cafe</span> <!-- Using cafe as baby bottle metaphor or restaurant for feeding -->
+</div>
+<h3 class="text-text-main dark:text-white text-base font-bold">Feeding</h3>
+</div>
+<p class="text-text-secondary text-xs pl-9">Most active: 10 AM</p>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold text-text-main dark:text-white tracking-tight">7 <span class="text-sm font-normal text-text-secondary">feeds</span></p>
+<p class="text-xs font-medium text-text-secondary">Avg per day</p>
+</div>
+</div>
+<div class="h-40 w-full mt-2 relative overflow-hidden">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 100 50">
+<defs>
+<lineargradient id="feedGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#a040e7" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#a040e7" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Area -->
+<path d="M0,50 L0,30 Q10,25 20,35 T40,20 T60,30 T80,15 T100,25 L100,50 Z" fill="url(#feedGradient)"></path>
+<!-- Line -->
+<path d="M0,30 Q10,25 20,35 T40,20 T60,30 T80,15 T100,25" fill="none" stroke="#a040e7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<!-- Dots -->
+<circle class="bg-card-light" cx="20" cy="35" fill="#a040e7" r="1.5" stroke="white" stroke-width="0.5"></circle>
+<circle cx="40" cy="20" fill="#a040e7" r="1.5" stroke="white" stroke-width="0.5"></circle>
+<circle cx="60" cy="30" fill="#a040e7" r="1.5" stroke="white" stroke-width="0.5"></circle>
+<circle cx="80" cy="15" fill="#a040e7" r="1.5" stroke="white" stroke-width="0.5"></circle>
+</svg>
+<div class="flex justify-between w-full text-[10px] text-text-secondary font-bold mt-1 px-1">
+<span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-1">
+<div class="flex items-center gap-1.5">
+<div class="size-2 rounded-full bg-accent-purple"></div>
+<span class="text-xs text-text-secondary">Nursing</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="size-2 rounded-full bg-accent-purple/30"></div>
+<span class="text-xs text-text-secondary">Bottle</span>
+</div>
+</div>
+</div>
+<!-- Diaper Changes Card -->
+<div class="flex flex-col gap-4 rounded-2xl bg-card-light dark:bg-card-dark p-5 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<div class="p-1.5 bg-accent-teal/10 rounded-lg text-accent-teal">
+<span class="material-symbols-outlined" style="font-size: 20px;">child_care</span>
+</div>
+<h3 class="text-text-main dark:text-white text-base font-bold">Diapers</h3>
+</div>
+<p class="text-text-secondary text-xs pl-9">Last changed: 2h ago</p>
+</div>
+<div class="text-right">
+<p class="text-2xl font-bold text-text-main dark:text-white tracking-tight">6 <span class="text-sm font-normal text-text-secondary">changes</span></p>
+<p class="text-xs font-medium text-text-secondary">Avg per day</p>
+</div>
+</div>
+<div class="flex items-end justify-between px-2 gap-3 h-32 mt-2">
+<!-- Monday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-orange rounded-t-md h-4 opacity-80"></div>
+<div class="w-full bg-accent-teal rounded-b-sm h-12"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">M</span>
+</div>
+<!-- Tuesday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-orange rounded-t-md h-2 opacity-80"></div>
+<div class="w-full bg-accent-teal rounded-b-sm h-8"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">T</span>
+</div>
+<!-- Wednesday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-orange rounded-t-md h-6 opacity-80"></div>
+<div class="w-full bg-accent-teal rounded-b-sm h-10"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">W</span>
+</div>
+<!-- Thursday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-orange rounded-t-md h-3 opacity-80"></div>
+<div class="w-full bg-accent-teal rounded-b-sm h-12"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">T</span>
+</div>
+<!-- Friday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<!-- Empty state example for visualization variety, or very low -->
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-teal rounded-md h-6 opacity-40"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">F</span>
+</div>
+<!-- Saturday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-orange rounded-t-md h-5 opacity-80"></div>
+<div class="w-full bg-accent-teal rounded-b-sm h-14"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">S</span>
+</div>
+<!-- Sunday -->
+<div class="flex flex-col items-center gap-2 h-full justify-end flex-1">
+<div class="w-full rounded-t-sm flex flex-col justify-end gap-[1px]">
+<div class="w-full bg-accent-orange rounded-t-md h-4 opacity-80"></div>
+<div class="w-full bg-accent-teal rounded-b-sm h-10"></div>
+</div>
+<span class="text-[10px] font-bold text-text-secondary">S</span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-1">
+<div class="flex items-center gap-1.5">
+<div class="size-2 rounded-full bg-accent-teal"></div>
+<span class="text-xs text-text-secondary">Wet</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="size-2 rounded-full bg-accent-orange/80"></div>
+<span class="text-xs text-text-secondary">Soiled</span>
+</div>
+</div>
+</div>
+<!-- Disclaimer Footer -->
+<div class="rounded-xl bg-gray-100 dark:bg-gray-800 p-4 flex gap-3 items-start mt-2">
+<span class="material-symbols-outlined text-text-secondary shrink-0" style="font-size: 20px;">info</span>
+<p class="text-text-secondary text-xs font-normal leading-relaxed">
+                    General guidance only; not medical advice. The patterns shown are based on your logs. Please consult your pediatrician for health concerns.
+                </p>
+</div>
+<!-- Bottom Spacer for Navigation -->
+<div class="h-4"></div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 border-t border-gray-200 dark:border-gray-700 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md pb-6 pt-3 px-6 z-20">
+<div class="flex items-end justify-between">
+<a class="flex flex-col items-center justify-center gap-1 group w-16" href="#">
+<span class="material-symbols-outlined text-text-secondary group-hover:text-primary transition-colors" style="font-size: 24px;">home</span>
+<span class="text-[10px] font-medium text-text-secondary group-hover:text-primary">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 group w-16" href="#">
+<div class="size-12 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30 -mt-8 mb-1 transition-transform group-active:scale-95">
+<span class="material-symbols-outlined" style="font-size: 28px;">add</span>
+</div>
+<span class="text-[10px] font-medium text-primary">Log</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 group w-16" href="#">
+<!-- Active State -->
+<span class="material-symbols-outlined text-primary" style="font-size: 24px; font-variation-settings: 'FILL' 1;">bar_chart</span>
+<span class="text-[10px] font-bold text-primary">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 group w-16" href="#">
+<span class="material-symbols-outlined text-text-secondary group-hover:text-primary transition-colors" style="font-size: 24px;">settings</span>
+<span class="text-[10px] font-medium text-text-secondary group-hover:text-primary">Settings</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

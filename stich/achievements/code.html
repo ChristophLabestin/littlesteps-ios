@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LittleSteps Achievements</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4094e7",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a242f",
+                        "gold": "#FFD700",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="sticky top-0 z-20 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto w-full">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Achievements</h2>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 w-full max-w-md mx-auto flex flex-col gap-6 p-4 pb-24">
+<!-- Summary Stats -->
+<div class="flex flex-col items-center justify-center">
+<div class="relative size-32 flex items-center justify-center">
+<!-- Circular Progress Ring SVG -->
+<svg class="size-full -rotate-90" viewbox="0 0 36 36">
+<!-- Background Circle -->
+<path class="text-slate-200 dark:text-slate-700" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<!-- Progress Circle (12/50 = 24%) -->
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="24, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<!-- Text Center -->
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-2xl font-bold text-slate-900 dark:text-white">12</span>
+<span class="text-xs font-medium text-slate-500 dark:text-slate-400">of 50</span>
+</div>
+</div>
+<p class="mt-2 text-sm font-medium text-slate-500 dark:text-slate-400">Total Unlocked</p>
+</div>
+<!-- Latest Unlocked Hero Card -->
+<div class="w-full">
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary via-[#60a5fa] to-[#93c5fd] dark:from-primary/80 dark:to-blue-900 p-6 shadow-lg shadow-primary/20">
+<!-- Background decorative elements -->
+<div class="absolute -right-6 -top-6 size-32 rounded-full bg-white/20 blur-2xl"></div>
+<div class="absolute -left-6 -bottom-6 size-24 rounded-full bg-yellow-300/20 blur-xl"></div>
+<div class="relative z-10 flex flex-col items-center text-center gap-3">
+<div class="inline-flex items-center gap-2 rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white backdrop-blur-md">
+<span class="material-symbols-outlined text-[16px]">celebration</span>
+                        Latest Milestone
+                    </div>
+<div class="rounded-full bg-white/20 p-4 backdrop-blur-sm ring-4 ring-white/10">
+<span class="material-symbols-outlined text-4xl text-white">bedtime</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold text-white">Sleep Master</h3>
+<p class="text-blue-50 text-sm mt-1">Logged 5 consecutive nights of sleep</p>
+</div>
+<p class="text-xs font-medium text-blue-100/80 mt-2">Unlocked 2 hours ago</p>
+</div>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="flex w-full">
+<div class="flex h-12 w-full items-center justify-center rounded-xl bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex flex-1 cursor-pointer h-full items-center justify-center rounded-lg px-2 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-surface-dark has-[:checked]:shadow-sm">
+<span class="text-sm font-semibold text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-primary">All</span>
+<input checked="" class="hidden" name="filter" type="radio" value="All"/>
+</label>
+<label class="flex flex-1 cursor-pointer h-full items-center justify-center rounded-lg px-2 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-surface-dark has-[:checked]:shadow-sm">
+<span class="text-sm font-semibold text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-primary">In Progress</span>
+<input class="hidden" name="filter" type="radio" value="In Progress"/>
+</label>
+<label class="flex flex-1 cursor-pointer h-full items-center justify-center rounded-lg px-2 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-surface-dark has-[:checked]:shadow-sm">
+<span class="text-sm font-semibold text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-primary">Completed</span>
+<input class="hidden" name="filter" type="radio" value="Completed"/>
+</label>
+</div>
+</div>
+<!-- Achievements List -->
+<div class="flex flex-col gap-4">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white px-1">Your Progress</h3>
+<!-- Card: In Progress -->
+<div class="group flex flex-col gap-3 rounded-xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex items-start gap-4">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary">
+<span class="material-symbols-outlined text-2xl">child_care</span>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-center mb-1">
+<h4 class="text-base font-bold text-slate-900 dark:text-white">Diaper Duty</h4>
+<span class="text-xs font-bold text-primary bg-primary/10 px-2 py-0.5 rounded-full">Lvl 1</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 leading-tight">Log 100 diaper changes to become a pro.</p>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="mt-1 flex flex-col gap-1.5">
+<div class="flex justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<span>80 / 100 logged</span>
+<span>80%</span>
+</div>
+<div class="h-2 w-full rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden">
+<div class="h-full rounded-full bg-primary w-[80%]"></div>
+</div>
+</div>
+</div>
+<!-- Card: In Progress -->
+<div class="group flex flex-col gap-3 rounded-xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex items-start gap-4">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-emerald-50 dark:bg-emerald-900/20 text-emerald-500">
+<span class="material-symbols-outlined text-2xl">straighten</span>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-center mb-1">
+<h4 class="text-base font-bold text-slate-900 dark:text-white">Growing Up</h4>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 leading-tight">Log 5 height measurements.</p>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="mt-1 flex flex-col gap-1.5">
+<div class="flex justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<span>1 / 5 logged</span>
+<span>20%</span>
+</div>
+<div class="h-2 w-full rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden">
+<div class="h-full rounded-full bg-emerald-500 w-[20%]"></div>
+</div>
+</div>
+</div>
+<!-- Card: Locked -->
+<div class="group flex items-center gap-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 p-4 border border-slate-100 dark:border-slate-800 opacity-70">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-700 text-slate-400">
+<span class="material-symbols-outlined text-2xl">restaurant</span>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-center mb-1">
+<h4 class="text-base font-bold text-slate-700 dark:text-slate-300">Solid Food Starter</h4>
+<span class="material-symbols-outlined text-slate-400 text-sm">lock</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-500 leading-tight">Log the first solid meal.</p>
+</div>
+</div>
+<!-- Card: Locked -->
+<div class="group flex items-center gap-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 p-4 border border-slate-100 dark:border-slate-800 opacity-70">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-700 text-slate-400">
+<span class="material-symbols-outlined text-2xl">dentistry</span>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex justify-between items-center mb-1">
+<h4 class="text-base font-bold text-slate-700 dark:text-slate-300">First Tooth</h4>
+<span class="material-symbols-outlined text-slate-400 text-sm">lock</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-500 leading-tight">Record the first tooth eruption.</p>
+</div>
+</div>
+<!-- Card: Completed (Example for filter logic) -->
+<div class="group flex items-center gap-4 rounded-xl bg-yellow-50/50 dark:bg-yellow-900/10 p-4 border border-yellow-100 dark:border-yellow-900/30">
+<div class="relative flex size-12 shrink-0 items-center justify-center rounded-full bg-yellow-100 dark:bg-yellow-900/40 text-yellow-600 dark:text-yellow-400">
+<span class="material-symbols-outlined text-2xl">photo_camera</span>
+<div class="absolute -right-1 -top-1 rounded-full bg-yellow-500 border-2 border-white dark:border-surface-dark size-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white">check</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<h4 class="text-base font-bold text-slate-900 dark:text-white">Paparazzi</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400 leading-tight">Uploaded 50 photos.</p>
+</div>
+<div class="text-xs font-bold text-yellow-600 dark:text-yellow-400 bg-yellow-100 dark:bg-yellow-900/40 px-2 py-1 rounded-lg">
+                    Done!
+                </div>
+</div>
+</div>
+</main>
+<!-- Celebration Modal (Hidden by default, shown concept) -->
+<!-- Ideally triggered via JS, here represented as a hidden layer for completeness of design system -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+<div class="relative w-full max-w-sm rounded-3xl bg-surface-light dark:bg-surface-dark p-6 shadow-2xl text-center overflow-hidden">
+<!-- Confetti decoration (static representation) -->
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none opacity-20" style="background-image: radial-gradient(#FFD700 2px, transparent 2px), radial-gradient(#4094e7 2px, transparent 2px); background-size: 20px 20px; background-position: 0 0, 10px 10px;"></div>
+<div class="relative z-10 flex flex-col items-center gap-4">
+<div class="size-20 rounded-full bg-yellow-100 dark:bg-yellow-900/30 flex items-center justify-center text-yellow-500 mb-2 animate-bounce">
+<span class="material-symbols-outlined text-5xl">emoji_events</span>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold text-slate-900 dark:text-white">Congratulations!</h2>
+<p class="text-slate-500 dark:text-slate-400 mt-2">You've unlocked the <strong class="text-primary">Sleep Master</strong> achievement.</p>
+</div>
+<button class="w-full rounded-xl bg-primary py-3 text-base font-bold text-white shadow-lg shadow-primary/30 hover:bg-blue-600 transition-colors">
+                    Awesome!
+                </button>
+</div>
+</div>
+</div>
+</body></html>

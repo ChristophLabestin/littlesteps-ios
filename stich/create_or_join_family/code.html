@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LittleSteps - Create or Join Family</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#60A5FA", // Soft Blue
+                        "secondary": "#F59E0B", // Warm Yellow
+                        "background-light": "#F8FAFC", // Slate 50
+                        "background-dark": "#0F172A", // Slate 900
+                        "card-dark": "#1E293B", // Slate 800
+                        "text-subtle": "#94A3B8", // Slate 400
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem", 
+                        "lg": "1.5rem", 
+                        "xl": "2rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white">
+<div class="relative flex h-full min-h-screen w-full max-w-md mx-auto flex-col overflow-x-hidden p-4">
+<header class="flex flex-col items-center pt-8 pb-6">
+<div class="flex flex-row items-center justify-center gap-3 mb-8">
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-8 rounded-full bg-primary shadow-[0_0_8px_rgba(96,165,250,0.5)]"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+</div>
+<div class="w-48 h-48 mb-6 rounded-full bg-gradient-to-b from-primary/10 to-transparent flex items-center justify-center p-4">
+<div class="w-full h-full bg-contain bg-center bg-no-repeat opacity-90" data-alt="Abstract soft focus parent holding baby silhouette" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJFaciPvK4OS86XfLrp6O5Vym-ETGCux8cmW0eIs0co6DmcUai5QRBNRJOFnvw-fxO91hd2Oh7Y-lBbz3O5rJgI3OD3LfD3HYnRIega6bRppZh0-qAiIKqdMnh4P9NXPtdaQRuq9DgZSCTO0gJSGT95WUyj1Gm_0NYTKWj7DZf2cXbRpDLPI37V4BFRBY6D3EBfQw2kD2P8uawjvY742pTYcb3f0OevsApsdeV6SdczYi_REqI9UMwYSaAsjaOOYgPHfgnsU8IpNA"); mask-image: radial-gradient(circle, black 60%, transparent 100%); -webkit-mask-image: radial-gradient(circle, black 60%, transparent 100%);'>
+</div>
+</div>
+<h1 class="text-3xl font-bold leading-tight text-center px-2 mb-2">Let's get started</h1>
+<p class="text-gray-500 dark:text-text-subtle text-base font-medium leading-relaxed text-center px-6">
+                Create a new space for your baby's journey or join an existing family partner.
+            </p>
+</header>
+<main class="flex flex-col gap-4 flex-1 justify-center py-4">
+<button class="group relative w-full text-left transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]">
+<div class="absolute inset-0 bg-primary/10 blur-xl rounded-xl opacity-0 group-hover:opacity-50 transition-opacity"></div>
+<div class="relative flex items-center justify-between gap-4 rounded-xl bg-white dark:bg-card-dark p-5 border border-gray-200 dark:border-primary/20 shadow-lg">
+<div class="flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]">add_home</span>
+</div>
+<div class="flex flex-col gap-1 flex-1">
+<h3 class="text-lg font-bold leading-tight text-gray-900 dark:text-white">Create a Family</h3>
+<p class="text-gray-500 dark:text-text-subtle text-sm font-medium">I'm setting this up for the first time</p>
+</div>
+<div class="flex items-center justify-center text-gray-400 dark:text-primary/50 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</button>
+<button class="group relative w-full text-left transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]">
+<div class="absolute inset-0 bg-secondary/10 blur-xl rounded-xl opacity-0 group-hover:opacity-50 transition-opacity"></div>
+<div class="relative flex items-center justify-between gap-4 rounded-xl bg-white dark:bg-card-dark p-5 border border-gray-200 dark:border-secondary/20 shadow-lg">
+<div class="flex items-center justify-center w-14 h-14 rounded-full bg-secondary/10 text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]">group_add</span>
+</div>
+<div class="flex flex-col gap-1 flex-1">
+<h3 class="text-lg font-bold leading-tight text-gray-900 dark:text-white">Join a Family</h3>
+<p class="text-gray-500 dark:text-text-subtle text-sm font-medium">I have an invite code</p>
+</div>
+<div class="flex items-center justify-center text-gray-400 dark:text-secondary/50 group-hover:text-secondary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</button>
+</main>
+<footer class="py-6 flex flex-col items-center gap-4">
+<div class="text-center">
+<span class="text-gray-500 dark:text-gray-400 text-sm">Already have an account? </span>
+<a class="text-primary font-bold text-sm hover:underline" href="#">Log in</a>
+</div>
+<a class="text-gray-400 dark:text-gray-600 text-xs font-medium hover:text-gray-500 dark:hover:text-gray-400 transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[14px]">help</span>
+                Need help?
+            </a>
+</footer>
+</div>
+
+</body></html>
